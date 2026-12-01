@@ -38,18 +38,22 @@ This sample demonstrates how to integrate Azure OpenAI with the Syncfusion [Blaz
 
 **Visual Studio Code**
 
-1. Clone or download this repository.
-2. Open the repository folder in Visual Studio Code.
-3. Open the integrated terminal.
-4. Navigate to the directory containing `BlazorAISample.csproj`.
-
-```bash
-dotnet restore
-dotnet run
-```
-
-5. Configure the Azure OpenAI credentials required by the sample.
-6. Open the local URL displayed in the terminal after the application starts.
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the directory containing `.csproj` file.
+4. Configure the Azure OpenAI endpoint, API key, and deployment name in the application settings as required by the sample.
+5. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+6. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+7. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Project Structure
 
